@@ -35,11 +35,11 @@ If you are not sure where to put something, open an issue instead ;)
 
 ### Gameserver Management
 
-* [Pterodactyl Panel](https://github.com/pterodactyl/panel) ⭐ 9,537 | 🐛 193 | 🌐 PHP | 📅 2026-11-23 – "Pterodactyl is the open-source game server management panel built with PHP7, Nodejs, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to administrators and users."
-* [Pelican Panel](https://github.com/pelican/panel) ⭐ 2,436 | 🐛 15 | 🌐 PHP | 📅 2026-11-23 - Open-source (AGPL-3.0) game server management panel built on Laravel, forked from Pterodactyl. Its Wings daemon runs each game server in its own Docker container.
+* [Pterodactyl Panel](https://github.com/pterodactyl/panel) ⭐ 9,541 | 🐛 193 | 🌐 PHP | 📅 2026-11-23 – "Pterodactyl is the open-source game server management panel built with PHP7, Nodejs, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to administrators and users."
+* [Pelican Panel](https://github.com/pelican/panel) ⭐ 2,439 | 🐛 15 | 🌐 PHP | 📅 2026-11-24 - Open-source (AGPL-3.0) game server management panel built on Laravel, forked from Pterodactyl. Its Wings daemon runs each game server in its own Docker container.
 * [get5](https://github.com/splewis/get5) ⭐ 554 | 🐛 12 | 🌐 SourcePawn | 📅 2026-11-14 – CS:GO Sourcemod plugin for competitive matches/scrims.
-* [eBot](https://github.com/deStrO/eBot-CSGO) ⭐ 383 | 🐛 10 | 🌐 PHP | 📅 2023-11-07 – CSGO Server Bot for easy match creation (might be outdated).
-* [FeatherPanel](https://github.com/MythicalLTD/FeatherPanel) ⭐ 250 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-23 – Open-source (AGPL-3.0) game server management panel; its FeatherWings daemon runs each game server in a Docker container.
+* [eBot](https://github.com/deStrO/eBot-CSGO) ⭐ 384 | 🐛 10 | 🌐 PHP | 📅 2023-11-07 – CSGO Server Bot for easy match creation (might be outdated).
+* [FeatherPanel](https://github.com/MythicalLTD/FeatherPanel) ⭐ 251 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-24 – Open-source (AGPL-3.0) game server management panel; its FeatherWings daemon runs each game server in a Docker container.
 * [PugSharp](https://github.com/Lan2Play/PugSharp) ⭐ 61 | 🐛 32 | 🌐 C# | 📅 2026-02-16 - CS2 CS# plugin for competitive matches/scrims, with api compatibility to get5.
 * [TMT](https://github.com/JensForstmann/tmt2) ⭐ 38 | 🐛 5 | 🌐 TypeScript | 📅 2026-09-26 – A tool to supervise/manage Counter-Strike 2 matches.
 * [Wilfred](https://github.com/wilfred-dev/wilfred) ⭐ 37 | 🐛 14 | 🌐 Python | 📅 2024-01-06 – "Wilfred is a command-line interface for running and managing game servers locally. It uses Docker to run game servers in containers, which means they are completely separated. Wilfred can run any game that can run in Docker."
@@ -54,7 +54,7 @@ If you are not sure where to put something, open an issue instead ;)
 * [srcdstop](https://github.com/991jo/srcdstop) ⭐ 3 | 🐛 0 | 🌐 Go | 📅 2019-12-12 – A CLI tool that shows how many people are on your SRCDS servers.
 * [gsltctrl\_minimal](https://github.com/991jo/gsltctrl_minimal) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2020-07-16 – A little script to manage GSLT tokens.
 * [standalone-rcon-client](https://github.com/Egosar93/standalone-rcon-client) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2025-08-18 - "The Standalone RCON Client is a web-based tool for securely sending RCON commands to CS2 servers."
-* [LANPilot](https://github.com/lan-dot-party/LANPilot) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-18 - "LANPilot: A web interface for monitoring and remote-controlling game servers at LAN parties without loggin into the machine"
+* [LANPilot](https://github.com/lan-dot-party/LANPilot) ⭐ 1 | 🐛 9 | 🌐 Python | 📅 2026-11-24 - "LANPilot: A web interface for monitoring and remote-controlling game servers at LAN parties without loggin into the machine"
 * [LinuxGSM](https://linuxgsm.com/) – The command-line tool for quick, simple deployment and management of Linux dedicated game servers.
 * [5stack.gg](https://docs.5stack.gg/) - "5stack: A Comprehensive Panel for Matchmaking, Server Management, Match Management, and Tournament Management"
 
@@ -79,10 +79,10 @@ If you are not sure where to put something, open an issue instead ;)
 * [Service Discovery Helper](https://github.com/OpenSourceLAN/service-discovery-helper) ⭐ 50 | 🐛 1 | 🌐 C | 📅 2018-10-25 – A program that forwards (some) broadcast traffic to other networks.
 * [GrokStat](https://github.com/vorot93/grokstat) ⭐ 29 | 🐛 1 | 🌐 Go | 📅 2017-02-10 – "Fast game server query tool. Retrieves information about game servers. Inspired by QStat."
 * [gamebridge](https://github.com/netwarlan/gamebridge) ⭐ 8 | 🐛 1 | 📅 2025-03-12 - Gamebridge allows you to carve up your LAN party network into many VLANs. Usually, this is a no-no for LAN parties due to the broadcasts needed to find local LAN game servers. Gamebridge rebroadcasts those game server finding beacons across many VLANs without passing anything else (ARP, BPDU, other non-game server broadcasts, etc.) using Linux ebtables. Very simple to set up and deploy. Created by [NETWAR](https://www.netwar.org)
-* [FlowGauge](https://github.com/lan-dot-party/FlowGauge) ⭐ 3 | 🐛 6 | 🌐 Go | 📅 2026-11-23 - A modular bandwidth testing tool with Multi-WAN support, DSCP flag configuration, and Grafana-compatible API.
+* [FlowGauge](https://github.com/lan-dot-party/FlowGauge) ⭐ 3 | 🐛 1 | 🌐 Go | 📅 2026-11-24 - A modular bandwidth testing tool with Multi-WAN support, DSCP flag configuration, and Grafana-compatible API.
 * [Discord Gameserver Notifier](https://github.com/lan-dot-party/Discord-Gameserver-Notifier) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2026-11-16 - Software so search local network of Gameserver and send Webhook into Discord Channel on new findings
 * [Gaming LAN Manager](https://github.com/SovereignBit/GamingLAN) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-03-09 - A specialized WireGuard wrapper to create zero-config Virtual LANs, allowing remote friends to play LAN games over the internet.
-* [LANLeecher](https://github.com/lan-dot-party/LANLeecher) ⭐ 0 | 🐛 1 | 🌐 Go | 📅 2026-11-19 - At LAN parties, LANLeecher counts how much every guest downloads and uploads and turns it into rankings – in the browser, on the beamer and via API.
+* [LANLeecher](https://github.com/lan-dot-party/LANLeecher) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-11-24 - At LAN parties, LANLeecher counts how much every guest downloads and uploads and turns it into rankings – in the browser, on the beamer and via API.
 * [bcast-bridge](https://git.kopf-tisch.de/razzor/bcast-bridge) – A PHP script that generates iptables rules that forward broadcast traffic to other networks. Used at NorthCon and LANresort.
 
 ### Caching
@@ -97,8 +97,8 @@ If you are not sure where to put something, open an issue instead ;)
 
 ### Monitoring
 
-* [Uptime-Kuma](https://github.com/louislam/uptime-kuma) ⭐ 94,797 | 🐛 858 | 🌐 JavaScript | 📅 2026-11-23 - Easy to host monitoring solution with a variety of checks from simple pings over TCP checks to gameserver queries. Native installation and Docker deployment solution are available.
-* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 53 | 🐛 9 | 🌐 Go | 📅 2026-11-23 - Self-hosted uptime monitor with game server checks (Source/A2S and Minecraft, with player counts) next to ping, TCP, UDP, DNS and HTTP checks. Single binary or Docker container, SQLite by default.
+* [Uptime-Kuma](https://github.com/louislam/uptime-kuma) ⭐ 94,835 | 🐛 870 | 🌐 JavaScript | 📅 2026-11-24 - Easy to host monitoring solution with a variety of checks from simple pings over TCP checks to gameserver queries. Native installation and Docker deployment solution are available.
+* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 57 | 🐛 6 | 🌐 Go | 📅 2026-11-24 - Self-hosted uptime monitor with game server checks (Source/A2S and Minecraft, with player counts) next to ping, TCP, UDP, DNS and HTTP checks. Single binary or Docker container, SQLite by default.
 * [checkmk-RCONserver](https://github.com/Hornochs/checkmk-RCONserver) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2022-10-20 – A local check for CheckMK to monitor GoldSrc Games (CS 1.6, Ricochet etc) and Source Games (CS:GO etc.).
 * [CheckMK](https://checkmk.com) – Free Monitoring System that can monitor almost everything and if a check is missing, write you own simple check.
 
@@ -125,4 +125,4 @@ Software that is not specifically made for LAN Parties, but is helpful for LAN P
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._

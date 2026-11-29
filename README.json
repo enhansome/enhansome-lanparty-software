@@ -235,7 +235,7 @@
                 "open_issues": 0,
                 "owner": "pseiler",
                 "repo": "puppet-lanserver",
-                "stars": 41,
+                "stars": 40,
                 "topics": [
                   "automation",
                   "bash-script",
@@ -280,7 +280,7 @@
                 "open_issues": 192,
                 "owner": "pterodactyl",
                 "repo": "panel",
-                "stars": 9553,
+                "stars": 9559,
                 "topics": [
                   "docker",
                   "free",
@@ -311,10 +311,10 @@
                 "language": "PHP",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T15:55:06Z",
-                "open_issues": 21,
+                "open_issues": 22,
                 "owner": "pelican",
                 "repo": "panel",
-                "stars": 2452,
+                "stars": 2454,
                 "topics": [
                   "admin",
                   "docker",
@@ -400,7 +400,7 @@
                 "id": 1023115587,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T16:17:36Z",
+                "last_commit": "2026-11-29T18:02:53Z",
                 "open_issues": 1,
                 "owner": "MythicalLTD",
                 "repo": "FeatherPanel",
@@ -1196,7 +1196,7 @@
                 "open_issues": 10,
                 "owner": "regix1",
                 "repo": "lancache-manager",
-                "stars": 43,
+                "stars": 44,
                 "topics": [
                   "cache-server",
                   "dashboard",
@@ -1241,11 +1241,11 @@
                 "id": 382496361,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:56:53Z",
-                "open_issues": 866,
+                "last_commit": "2026-11-29T16:31:03Z",
+                "open_issues": 868,
                 "owner": "louislam",
                 "repo": "uptime-kuma",
-                "stars": 94993,
+                "stars": 95030,
                 "topics": [
                   "docker",
                   "monitor",
@@ -1275,11 +1275,11 @@
                 "id": 1189028253,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T18:12:59Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-29T18:40:31Z",
+                "open_issues": 8,
                 "owner": "fclairamb",
                 "repo": "solidping",
-                "stars": 68,
+                "stars": 69,
                 "topics": [
                   "alerting",
                   "devops",
@@ -1392,7 +1392,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:30:05.990Z",
+    "last_updated": "2026-11-29T18:53:59.985Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list with awesome software for awesome LAN parties and their organizers.",
